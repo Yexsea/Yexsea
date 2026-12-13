@@ -53,8 +53,8 @@ Kendi kendime eğleneceğim kodlar yazmayı, hem Linux hem Windows masaüstümü
 - **E-posta:** [yemrem9@gmail.com](mailto:yemrem9@gmail.com)
 - **Open VSX:** [open-vsx.org/namespace/yexsea](https://open-vsx.org/namespace/yexsea)
 - **Discord:** `Yexsea`
-- **Steam:** `1008270979`
-- **Instagram:** `Yakishi`
+- **Steam:** [steamcommunity.com/id/yexsea](https://steamcommunity.com/id/yexsea/)
+- **Instagram:** [instagram.com/yexsea](https://www.instagram.com/yexsea/)
 
 ---
 
@@ -90,5 +90,5 @@ I love writing software to entertain myself, customizing both my Linux and Windo
 - **Email:** [yemrem9@gmail.com](mailto:yemrem9@gmail.com)
 - **Open VSX:** [open-vsx.org/namespace/yexsea](https://open-vsx.org/namespace/yexsea)
 - **Discord:** `Yexsea`
-- **Steam:** `1008270979`
-- **Instagram:** `Yakishi`
+- **Steam:** [steamcommunity.com/id/yexsea](https://steamcommunity.com/id/yexsea/)
+- **Instagram:** [instagram.com/yexsea](https://www.instagram.com/yexsea/)
