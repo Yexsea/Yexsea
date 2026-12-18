@@ -1,4 +1,4 @@
-# Merhaba, ben Yakishi 👋
+# Merhaba, ben Yakishi
 
 **🌐 Dil / Language:** [🇹🇷 Türkçe](#-türkçe) · [🇬🇧 English](#-english)
 
